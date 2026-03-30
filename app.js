@@ -1,8 +1,11 @@
-require('dotenv').config()
-const path = require('node:path')
-const { PORT } = process.env
 const express = require('express')
 const router = require('./routes/resourceRouter')
+
+require('dotenv').config()
+const { PORT } = process.env
+
+const path = require('node:path')
+
 
 const app = express()
 
